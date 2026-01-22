@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-600: #16a34a;
+  --color-primary-700: #15803d;
+}
+
+.gradient-green {
+  background: linear-gradient(135deg, #22c55e 0%, #15803d 100%);
+}
